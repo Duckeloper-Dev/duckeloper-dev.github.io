@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duckeloper | Small, quiet Android apps</title>
+<meta name="description" content="Duckeloper makes small, quiet Android apps. The first one is Eshraq (إشراق), a free alarm clock that changes with the four seasons. No ads, no account.">
+<meta name="theme-color" content="#29485f">
+<link rel="canonical" href="https://duckeloper-dev.github.io/">
+<link rel="alternate" hreflang="en" href="https://duckeloper-dev.github.io/"><link rel="alternate" hreflang="ar" href="https://duckeloper-dev.github.io/ar/"><link rel="alternate" hreflang="x-default" href="https://duckeloper-dev.github.io/">
+<link rel="icon" type="image/png" href="/img/favicon.png"><link rel="apple-touch-icon" href="/img/icon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Duckeloper | Small, quiet Android apps"><meta property="og:description" content="Duckeloper makes small, quiet Android apps. The first one is Eshraq (إشراق), a free alarm clock that changes with the four seasons. No ads, no account."><meta property="og:url" content="https://duckeloper-dev.github.io/"><meta property="og:image" content="https://duckeloper-dev.github.io/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Duckeloper","url":"https://duckeloper-dev.github.io/","inLanguage":["en","ar"],"sameAs":["https://whatsapp.com/channel/0029VbF9n2O5EjxzXl44zB19"]}</script>
+<style>@font-face{font-family:Tajawal;font-display:swap;src:url(/tajawal.woff2) format("woff2")}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#101d2b url(/img/paper-dark.webp);color:#e9ebe4;font:19px/1.55 Tajawal,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}main,html{overflow-x:hidden}@supports(overflow:clip){html{overflow-x:visible}main{overflow:clip visible}}
+p{margin:0;text-wrap:pretty}img,svg{display:block}a{color:inherit}
+@media(hover:hover) and (pointer:fine){::-webkit-scrollbar{width:16px}::-webkit-scrollbar-track{background:#0d1926}::-webkit-scrollbar-thumb{min-height:60px;background:#e2611a;border:4px solid #0d1926;border-radius:9px 7px 10px 6px}::-webkit-scrollbar-thumb:hover{background:#ff9a42}@supports not selector(::-webkit-scrollbar){html{scrollbar-color:#e2611a #0d1926}}}
+:focus-visible{outline:3px solid #ff9a42;outline-offset:3px}
+.stage{--h:min(100vh,1000px);position:relative;z-index:2;height:var(--h);min-height:520px;overflow:hidden;background:#29485f;contain:strict}
+@supports(height:1svh){.stage{--h:min(100svh,1000px)}}
+.scene{position:absolute;left:50%;top:50%;width:calc(1.06*max(100vw,var(--h)*1.6));transform:translate(-50%,-50%)}
+.scene:before{content:"";display:block;padding-top:62.5%}
+.lay,.lay img{position:absolute;left:0;top:0;width:100%;height:100%}
+.duck{position:absolute;left:34.3%;top:35.1%;width:28.67%}
+.duck img{width:100%;height:auto}
+.head{position:absolute;left:0;top:0;width:100%;transform-origin:54.7% 53%}
+.head svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.name{position:absolute;margin:0;left:50%;top:5.5vh;width:min(80vw,1080px);transform:translateX(-50%);font-size:0}
+.name:before{content:"";display:block;padding-top:14.3%}
+.name i{position:absolute;background:url(/img/name.webp) 0 0/1000% 100%;transform-origin:50% -120%}
+.name i:before{content:"";position:absolute;left:50%;bottom:86%;height:100vh;width:2px;margin-left:-1px;background:#d3dfdf}
+.name i:nth-child(1){background-position:0% 0;animation-delay:-0.0s}.name i:nth-child(2){background-position:11.11% 0;animation-delay:-1.7s}.name i:nth-child(3){background-position:22.22% 0;animation-delay:-3.4s}.name i:nth-child(4){background-position:33.33% 0;animation-delay:-0.1s}.name i:nth-child(5){background-position:44.44% 0;animation-delay:-1.8s}.name i:nth-child(6){background-position:55.56% 0;animation-delay:-3.5s}.name i:nth-child(7){background-position:66.67% 0;animation-delay:-0.2s}.name i:nth-child(8){background-position:77.78% 0;animation-delay:-1.9s}.name i:nth-child(9){background-position:88.89% 0;animation-delay:-3.6s}.name i:nth-child(10){background-position:100% 0;animation-delay:-0.3s}
+.name i:nth-child(1){left:-6.68%;top:-7.31%;width:16.48%;height:100.2%}.name i:nth-child(2){left:9.82%;top:-1.71%;width:16.48%;height:100.2%}.name i:nth-child(3){left:17.93%;top:-8.6%;width:16.48%;height:100.2%}.name i:nth-child(4){left:30.02%;top:-3.35%;width:16.48%;height:100.2%}.name i:nth-child(5){left:39.96%;top:-1.77%;width:16.48%;height:100.2%}.name i:nth-child(6){left:44.42%;top:-8.41%;width:16.48%;height:100.2%}.name i:nth-child(7){left:56.94%;top:-5.86%;width:16.48%;height:100.2%}.name i:nth-child(8){left:64.62%;top:-3.16%;width:16.48%;height:100.2%}.name i:nth-child(9){left:79.62%;top:-5.61%;width:16.48%;height:100.2%}.name i:nth-child(10){left:84.08%;top:-10.64%;width:16.48%;height:100.2%}
+.slip{position:absolute;left:50%;bottom:4.2%;transform:translateX(-50%) rotate(-.8deg);width:max-content;max-width:88vw;padding:12px 30px 8px;color:#172433;font-size:21px;line-height:1.35;text-align:center;background:#e9ebe4 url(/img/paper-bone.webp);clip-path:polygon(0 6%,1.6% 34%,.3% 62%,1.8% 100%,98.8% 95%,99.7% 60%,98.3% 32%,100% 0)}
+.lang{position:absolute;right:0;top:20px;width:112px;padding:12px 14px 9px 18px;text-align:center;color:#172433;font-size:18px;line-height:1.3;text-decoration:none;background:#c9d6d9;clip-path:polygon(9% 0,100% 4%,100% 97%,7% 100%,0 48%)}
+main{max-width:1180px;margin:0 auto;padding:0 28px}
+.pick{position:fixed;top:50%;left:50%;margin:0;opacity:0;pointer-events:none}
+.app{position:relative;padding:110px 0 90px;--a:#8fb9a0;--b:#2c6b4c}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:70px;align-items:center}
+#s2:checked~.grid{--a:#f3b06c;--b:#c8571a}#s3:checked~.grid{--a:#e6c987;--b:#a5441c}#s4:checked~.grid{--a:#a9cfee;--b:#3f79ad}
+.phone{position:relative;width:min(310px,74vw);margin:0 auto}
+.phone:before,.phone:after{content:"";position:absolute;z-index:-1;inset:-20px -30px;background:var(--b);transform:rotate(-4.5deg);clip-path:polygon(1% 0,37% 1.2%,99% .4%,98.6% 47%,100% 99.4%,51% 98.7%,.4% 100%,1.6% 58%)}
+.phone:after{inset:-10px -22px;background:var(--a);transform:rotate(3deg)}
+.app,.call{isolation:isolate}
+.frame{padding:13px 12px 15px;background:#0b1520;clip-path:polygon(0 1.4%,4% 0,52% .5%,96% 0,100% 1.6%,99.2% 50%,100% 98.2%,95% 100%,47% 99.5%,3.6% 100%,0 98.4%,.7% 44%)}
+.frame img{display:none;width:100%;height:auto;border-radius:14px}
+#s1:checked~.grid .f1,#s2:checked~.grid .f2,#s3:checked~.grid .f3,#s4:checked~.grid .f4{display:block}
+.tag{position:relative;padding:60px 40px 36px;color:#172433}
+.tag:before,.tag:after{content:"";position:absolute;z-index:-1;inset:0;background:#e9ebe4 url(/img/paper-bone.webp);clip-path:polygon(0 9%,7% 0,93% .7%,100% 8%,99.3% 52%,100% 99%,52% 99.4%,.6% 100%,.9% 50%)}
+.tag:before{z-index:-2;background:#060e17;transform:translate(9px,11px)}
+.hole{position:absolute;left:50%;top:18px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#101d2b;border:6px solid #b9672a}
+.hole:before{content:"";position:absolute;left:50%;bottom:4px;width:3px;margin-left:-1px;height:420px;background:#c3cfcf}
+/* every text keeps room for its twin in the other language, so switching never pushes anything */
+.tw{display:grid}.btn.tw{display:inline-grid}.tw>*,.tw:after{grid-area:1/1}.tw:after{content:attr(data-o);visibility:hidden}
+.mark,.big{display:flex;margin:0 0 16px;height:92px}.mark svg,.big svg{width:auto;height:100%;max-width:100%;margin:0}.mark.en{padding:8px 0}
+.tag p+p{margin-top:12px}
+.tag .btn{margin-top:20px}
+.seals{position:relative;margin-top:36px;padding:24px 26px 32px;color:#172433}
+.seals:before,.seals:after{content:"";position:absolute;z-index:-1;inset:0;background:#e9ebe4 url(/img/paper-bone.webp);clip-path:polygon(.6% 2%,48% 0,99.4% 2.6%,100% 48%,99% 100%,53% 98.6%,0 99.4%,.8% 54%)}
+.seals:before{z-index:-2;background:#060e17;transform:translate(9px,11px)}
+.seals p{margin-bottom:12px;font-size:21px;line-height:1.3}
+.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.seals label{display:block;padding:8px 6px 7px;cursor:pointer;text-align:center;font-size:18px;line-height:1.3;background:#fff;border:2px solid #7d8c93;border-radius:13px 10px 14px 9px;box-shadow:0 7px 0 #7d8c93;-webkit-tap-highlight-color:transparent;user-select:none}
+.seals i{display:block;width:100%;max-width:88px;margin:0 auto 4px}.seals i:before{content:"";display:block;padding-top:100%;background:url(/img/seals.webp) 0 0/400% 100%}
+.seals label:nth-child(2) i:before{background-position:33.33% 0}.seals label:nth-child(3) i:before{background-position:66.66% 0}.seals label:nth-child(4) i:before{background-position:100% 0}
+.seals label:hover{border-color:#172433;box-shadow:0 7px 0 #172433}
+.seals label:active{transform:translateY(5px);box-shadow:0 2px 0 #172433}
+#s1:checked~.grid [for=s1],#s2:checked~.grid [for=s2],#s3:checked~.grid [for=s3],#s4:checked~.grid [for=s4]{background:var(--a);border-color:#172433;box-shadow:0 2px 0 #172433;transform:translateY(5px)}
+#s1:focus-visible~.grid [for=s1],#s2:focus-visible~.grid [for=s2],#s3:focus-visible~.grid [for=s3],#s4:focus-visible~.grid [for=s4]{outline:3px solid #ff9a42;outline-offset:3px}
+.call{position:relative;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:50px;align-items:center}
+.call>img{width:100%;height:auto;align-self:end}
+.call>div{padding:20px 0 70px}
+.big{height:auto;aspect-ratio:470/92;max-width:470px}
+.call p{color:#c5d2d6;max-width:30em}
+.btn{margin-top:24px;padding:15px 28px 11px;background:#e2611a;color:#0b1520;font-size:21px;line-height:1.3;text-decoration:none;clip-path:polygon(0 7%,98.7% 0,100% 93%,1.3% 100%)}
+.btn:hover{background:#f57a33}
+footer{position:relative;margin-top:-26px;padding:58px 28px 34px;background:#0a141e;clip-path:polygon(0 20px,7% 9px,15% 17px,26% 4px,38% 14px,47% 6px,59% 18px,70% 5px,82% 15px,91% 3px,100% 13px,100% 100%,0 100%)}
+footer div{max-width:1124px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;color:#a9bcc6}
+footer a,footer span{display:inline-block;padding:10px 0}footer span:first-child{margin-inline-end:auto}
+@media(min-aspect-ratio:17/10) and (min-height:560px){.scene{transform:translate(-50%,-56%)}.slip{bottom:3%}}
+@media(max-aspect-ratio:1/1){.stage{--h:min(100vh,188vw)}@supports(height:1svh){.stage{--h:min(100svh,188vw)}}
+.scene{width:calc(1.06*max(100vw,var(--h)*.5334))}.scene:before{padding-top:187.5%}.duck{left:16.6%;top:42.9%;width:61.05%}
+.name{width:84vw;top:4%}.name:before{padding-top:55.1%}.name i:nth-child(1){left:-16.36%;top:-1.59%;width:40.35%;height:63.68%}.name i:nth-child(2){left:24.43%;top:-2.68%;width:40.35%;height:63.68%}.name i:nth-child(3){left:44.69%;top:-5.24%;width:40.35%;height:63.68%}.name i:nth-child(4){left:74.69%;top:-6.47%;width:40.35%;height:63.68%}.name i:nth-child(5){left:-2.57%;top:58.33%;width:27.78%;height:43.84%}.name i:nth-child(6){left:5.22%;top:55.51%;width:27.78%;height:43.84%}.name i:nth-child(7){left:26.6%;top:54.63%;width:27.78%;height:43.84%}.name i:nth-child(8){left:39.82%;top:58.36%;width:27.78%;height:43.84%}.name i:nth-child(9){left:65.37%;top:58.52%;width:27.78%;height:43.84%}.name i:nth-child(10){left:73.16%;top:54.46%;width:27.78%;height:43.84%}.name i:before{height:60vh}.slip{bottom:3.4%}.lang{top:auto;bottom:18%}}
+@media(max-width:820px){body{font-size:18px}main{padding:0 20px}.app{padding:96px 0 60px}.grid,.call{grid-template-columns:minmax(0,1fr);gap:64px}.grid>div:first-child{order:2}.tag{padding:58px 26px 30px}.seals{padding:20px 16px 28px}.row{gap:9px}.seals label{padding:6px 2px 5px;font-size:17px}.call{gap:0}.call>div{padding:10px 0 40px}.call>img{order:2;max-width:480px;margin:0 auto}.phone:before{inset:-16px -18px}.phone:after{inset:-9px -14px}.slip{font-size:19px;padding:11px 22px 7px}}
+@media(prefers-reduced-motion:no-preference){
+.go .name i{animation-name:sway;animation-duration:5s;animation-timing-function:steps(10);animation-iteration-count:infinite;animation-direction:alternate}
+.go .head{animation:nod 4.6s steps(8) infinite alternate}.go .code path:nth-child(even){animation:blip 3.7s steps(1) infinite}
+@keyframes sway{from{transform:rotate(-1.3deg)}to{transform:rotate(1.3deg)}}@keyframes nod{from{transform:rotate(-1.1deg)}to{transform:rotate(1.3deg)}}@keyframes blip{0%,82%{opacity:1}84%,92%{opacity:0}}}</style>
+</head>
+<body>
+<header class="stage">
+<div class="scene" role="img" data-t data-keep aria-label="A small duck in a bone mask, standing in a cave made of cut paper">
+<picture class="lay bg"><source media="(max-aspect-ratio:1/1)" srcset="/img/scene-tall-s.webp 560w,/img/scene-tall.webp 800w" sizes="106vw"><img src="/img/scene-wide-s.webp" srcset="/img/scene-wide-s.webp 1200w,/img/scene-wide.webp 1920w" sizes="106vw" alt="" decoding="async" fetchpriority="high"></picture>
+<div class="duck"><img src="/img/duck-body.webp" width="640" height="718" alt="" decoding="async"><div class="head"><img src="/img/duck-head.webp" width="640" height="718" alt="" decoding="async"><svg class="code" viewBox="110 200 740 830" fill="#9bffd2" aria-hidden="true"><path d="M481 454L511 452L512 460L482 461Z"/><path d="M493 476L527 474L528 482L494 483Z"/><path d="M480 498L504 496L505 504L481 505Z"/><path d="M376 458L391 456L392 464L377 465Z"/><path d="M382 478L399 476L400 484L383 485Z"/><path d="M376 498L389 496L390 504L377 505Z"/></svg></div></div>
+<picture class="lay front"><source media="(max-aspect-ratio:1/1)" srcset="/img/front-tall-s.webp 560w,/img/front-tall.webp 800w" sizes="106vw"><img src="/img/front-wide-s.webp" srcset="/img/front-wide-s.webp 1200w,/img/front-wide.webp 1920w" sizes="106vw" alt="" decoding="async"></picture>
+</div>
+<h1 class="name" role="img" aria-label="Duckeloper" dir="ltr"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>Duckeloper</h1>
+<p class="slip" data-t dir="ltr">Small, quiet Android apps.</p>
+<a class="lang" data-t href="/ar/" lang="ar" hreflang="ar">عربي</a>
+</header>
+<main>
+<section class="app" id="eshraq">
+<input class="pick" type="radio" name="season" id="s1" checked><input class="pick" type="radio" name="season" id="s2"><input class="pick" type="radio" name="season" id="s3"><input class="pick" type="radio" name="season" id="s4">
+<div class="grid">
+<div class="phone"><div class="frame"><img class="f1" data-t src="/img/eshraq-en-0.webp" width="420" height="807" loading="lazy" decoding="async" alt="Eshraq in its spring colours"><img class="f2" data-t src="/img/eshraq-en-1.webp" width="420" height="807" loading="lazy" decoding="async" alt="Eshraq in its summer colours"><img class="f3" data-t src="/img/eshraq-en-2.webp" width="420" height="807" loading="lazy" decoding="async" alt="Eshraq in its autumn colours"><img class="f4" data-t src="/img/eshraq-en-3.webp" width="420" height="807" loading="lazy" decoding="async" alt="Eshraq in its winter colours"></div></div>
+<div><div class="tag"><b class="hole"></b><div class="words" data-t dir="ltr"><h2 class="mark en"><svg class="eshraq en" viewBox="0 0 788 196" role="img" aria-label="Eshraq"><g transform="translate(-20 -38)" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path d="M102 76H30V220H102M30 148H90M218 100C204 68 136 66 134 110C133 158 221 136 221 184C221 230 144 230 129 194M273 170H355M414 220V76H452a39 39 0 0 1 0 78H414M450 154L492 220M524 220L580 76L636 220M660 148a68 72 0 1 1 136 0a68 72 0 1 1 -136 0z"/><path fill="currentColor" stroke="none" d="M260 132C260 108 243 96 238 60C252 63 260 70 268 84C276 70 284 63 298 60C293 96 276 108 276 132L278 230H258zM352 132C352 108 335 96 330 60C344 63 352 70 360 84C368 70 376 63 390 60C385 96 368 108 368 132L370 230H350z"/><path fill="#E2611A" stroke="none" d="M268 38c11 13 11 28 0 42c-11 -14 -11 -29 0 -42zM360 38c11 13 11 28 0 42c-11 -14 -11 -29 0 -42z"/><path stroke="#E2611A" stroke-width="7" d="M260 130H276M352 130H368"/><path stroke="#E2611A" stroke-width="14" d="M554 172H606"/><path fill="#E2611A" stroke="none" transform="translate(752 186) rotate(-42)" d="M0 0c18.6 19.84 18.6 43.4 0 62c-18.6 -18.6 -18.6 -42.16 0 -62z"/></g></svg></h2><p class="tw" data-o="«إشراق» منبّه بيتغيّر شكله مع فصول السنة الأربعة."><span>Eshraq is an alarm clock that changes with the four seasons.</span></p><p class="tw" data-o="وداعم للصم كمان: اهتزاز قوي، وفلاش الكاميرا، وشاشة بتنوّر. مجاني، من غير إعلانات ومن غير حساب."><span>It works for deaf people too: strong vibration, a blinking camera light and a flashing screen. Free, no ads, no account.</span></p><p class="tw" data-o="لسه في مرحلة التجربة، وقريب على جوجل بلاي."><span>In testing now. Coming to Google Play.</span></p><a class="btn tw" data-o="شوف إشراق وانضم للتجربة" href="/eshraq/"><span>See Eshraq and join the test</span></a></div></div>
+<div class="seals"><div data-t dir="ltr"><p class="tw" data-o="دوس على فصل وشوف شكله"><span>Tap a season to change its look</span></p></div><div class="row" data-t data-keep dir="ltr"><label for="s1"><i></i><span data-t>Spring</span></label><label for="s2"><i></i><span data-t>Summer</span></label><label for="s3"><i></i><span data-t>Autumn</span></label><label for="s4"><i></i><span data-t>Winter</span></label></div></div></div>
+</div>
+</section>
+<section class="call">
+<img src="/img/call.webp" width="800" height="533" loading="lazy" decoding="async" alt="">
+<div data-t dir="ltr"><h2 class="big"><svg class="cut" viewBox="-4 -6 1003 120" role="img" aria-label="Hear it first"><path d="M-2.0 -8.3L-1.8 99.2L27.0 99.5L27.5 -6.8ZM55.7 -6.6L54.3 97.1L84.6 97.6L83.7 -7.5ZM11.7 55.5L71.5 53.0L71.1 32.7L11.6 36.9ZM159.6 -13.9L102.9 -13.9L101.2 7.2L157.6 5.2ZM92.4 -12.2L95.6 106.2L120.2 103.9L123.7 -10.0ZM103.8 108.2L161.6 104.9L159.3 87.5L100.1 85.5ZM105.0 56.2L148.8 54.2L150.3 31.5L106.2 35.4ZM210.0 106.3L242.8 -3.0L216.4 -13.2L180.6 99.4ZM213.8 -1.1L246.1 108.5L274.2 99.5L236.6 -13.1ZM207.5 78.7L249.5 75.8L248.5 54.1L204.8 57.7ZM312.5 104.5L310.5 -4.6L285.8 -6.5L285.6 107.7ZM292.7 12.0L344.7 18.6L346.6 -3.1L293.6 -5.7ZM321.3 7.8L340.5 44.0L365.1 33.2L345.3 -6.0ZM340.1 17.9L321.8 58.0L345.9 72.3L366.5 31.0ZM342.8 44.5L296.2 53.0L295.9 73.4L346.5 64.6ZM309.1 65.0L344.4 113.4L365.7 98.5L328.7 51.6ZM418.8 1.7L417.4 105.4L445.8 106.3L445.3 -0.1ZM470.5 8.5L534.3 10.9L534.4 -9.2L468.3 -11.1ZM488.5 -3.4L485.5 102.6L513.1 104.1L515.8 -1.7ZM657.5 -6.4L603.1 -8.7L601.0 11.6L661.4 12.5ZM596.9 -4.4L593.5 106.0L621.9 104.4L622.6 -7.1ZM607.6 61.4L649.5 57.2L650.7 37.9L606.0 43.8ZM679.1 -2.2L680.1 105.1L710.2 105.0L708.9 -0.7ZM745.9 101.4L746.7 -11.6L717.0 -9.1L720.1 98.7ZM726.9 7.7L776.5 13.6L780.8 -9.3L727.8 -12.4ZM757.2 1.3L778.5 39.2L802.1 25.4L780.3 -13.2ZM777.5 10.9L757.6 51.0L781.9 65.7L802.7 23.9ZM777.7 40.6L731.0 44.7L730.2 65.4L781.5 60.5ZM744.0 61.8L780.7 107.9L802.2 91.1L765.4 42.4ZM886.8 2.1L859.7 -15.8L845.4 2.5L872.7 21.8ZM857.5 -16.6L823.3 1.6L834.4 23.5L871.7 3.1ZM818.6 1.5L816.7 39.1L845.4 43.5L848.6 0.3ZM820.4 39.3L874.9 71.8L887.1 51.0L833.7 19.6ZM857.1 49.5L868.0 93.1L895.0 85.0L886.3 46.0ZM876.4 65.2L843.8 90.6L856.9 110.5L891.9 85.5ZM868.8 88.0L830.9 72.9L822.5 92.6L856.8 109.3ZM915.7 8.5L980.0 7.8L981.1 -12.6L916.0 -9.5ZM934.0 -5.2L933.3 100.9L961.3 99.6L960.4 -5.2Z" fill="#05101a" transform="translate(4 6)" opacity=".55"/><path d="M-2.0 -8.3L-1.8 99.2L27.0 99.5L27.5 -6.8ZM55.7 -6.6L54.3 97.1L84.6 97.6L83.7 -7.5ZM11.7 55.5L71.5 53.0L71.1 32.7L11.6 36.9ZM159.6 -13.9L102.9 -13.9L101.2 7.2L157.6 5.2ZM92.4 -12.2L95.6 106.2L120.2 103.9L123.7 -10.0ZM103.8 108.2L161.6 104.9L159.3 87.5L100.1 85.5ZM105.0 56.2L148.8 54.2L150.3 31.5L106.2 35.4ZM210.0 106.3L242.8 -3.0L216.4 -13.2L180.6 99.4ZM213.8 -1.1L246.1 108.5L274.2 99.5L236.6 -13.1ZM207.5 78.7L249.5 75.8L248.5 54.1L204.8 57.7ZM312.5 104.5L310.5 -4.6L285.8 -6.5L285.6 107.7ZM292.7 12.0L344.7 18.6L346.6 -3.1L293.6 -5.7ZM321.3 7.8L340.5 44.0L365.1 33.2L345.3 -6.0ZM340.1 17.9L321.8 58.0L345.9 72.3L366.5 31.0ZM342.8 44.5L296.2 53.0L295.9 73.4L346.5 64.6ZM309.1 65.0L344.4 113.4L365.7 98.5L328.7 51.6ZM418.8 1.7L417.4 105.4L445.8 106.3L445.3 -0.1ZM470.5 8.5L534.3 10.9L534.4 -9.2L468.3 -11.1ZM488.5 -3.4L485.5 102.6L513.1 104.1L515.8 -1.7ZM657.5 -6.4L603.1 -8.7L601.0 11.6L661.4 12.5ZM596.9 -4.4L593.5 106.0L621.9 104.4L622.6 -7.1ZM607.6 61.4L649.5 57.2L650.7 37.9L606.0 43.8ZM679.1 -2.2L680.1 105.1L710.2 105.0L708.9 -0.7ZM745.9 101.4L746.7 -11.6L717.0 -9.1L720.1 98.7ZM726.9 7.7L776.5 13.6L780.8 -9.3L727.8 -12.4ZM757.2 1.3L778.5 39.2L802.1 25.4L780.3 -13.2ZM777.5 10.9L757.6 51.0L781.9 65.7L802.7 23.9ZM777.7 40.6L731.0 44.7L730.2 65.4L781.5 60.5ZM744.0 61.8L780.7 107.9L802.2 91.1L765.4 42.4ZM886.8 2.1L859.7 -15.8L845.4 2.5L872.7 21.8ZM857.5 -16.6L823.3 1.6L834.4 23.5L871.7 3.1ZM818.6 1.5L816.7 39.1L845.4 43.5L848.6 0.3ZM820.4 39.3L874.9 71.8L887.1 51.0L833.7 19.6ZM857.1 49.5L868.0 93.1L895.0 85.0L886.3 46.0ZM876.4 65.2L843.8 90.6L856.9 110.5L891.9 85.5ZM868.8 88.0L830.9 72.9L822.5 92.6L856.8 109.3ZM915.7 8.5L980.0 7.8L981.1 -12.6L916.0 -9.5ZM934.0 -5.2L933.3 100.9L961.3 99.6L960.4 -5.2Z" fill="#fff" transform="translate(-1.6 -2)"/><path d="M-2.0 -8.3L-1.8 99.2L27.0 99.5L27.5 -6.8ZM55.7 -6.6L54.3 97.1L84.6 97.6L83.7 -7.5ZM11.7 55.5L71.5 53.0L71.1 32.7L11.6 36.9ZM159.6 -13.9L102.9 -13.9L101.2 7.2L157.6 5.2ZM92.4 -12.2L95.6 106.2L120.2 103.9L123.7 -10.0ZM103.8 108.2L161.6 104.9L159.3 87.5L100.1 85.5ZM105.0 56.2L148.8 54.2L150.3 31.5L106.2 35.4ZM210.0 106.3L242.8 -3.0L216.4 -13.2L180.6 99.4ZM213.8 -1.1L246.1 108.5L274.2 99.5L236.6 -13.1ZM207.5 78.7L249.5 75.8L248.5 54.1L204.8 57.7ZM312.5 104.5L310.5 -4.6L285.8 -6.5L285.6 107.7ZM292.7 12.0L344.7 18.6L346.6 -3.1L293.6 -5.7ZM321.3 7.8L340.5 44.0L365.1 33.2L345.3 -6.0ZM340.1 17.9L321.8 58.0L345.9 72.3L366.5 31.0ZM342.8 44.5L296.2 53.0L295.9 73.4L346.5 64.6ZM309.1 65.0L344.4 113.4L365.7 98.5L328.7 51.6ZM418.8 1.7L417.4 105.4L445.8 106.3L445.3 -0.1ZM470.5 8.5L534.3 10.9L534.4 -9.2L468.3 -11.1ZM488.5 -3.4L485.5 102.6L513.1 104.1L515.8 -1.7ZM657.5 -6.4L603.1 -8.7L601.0 11.6L661.4 12.5ZM596.9 -4.4L593.5 106.0L621.9 104.4L622.6 -7.1ZM607.6 61.4L649.5 57.2L650.7 37.9L606.0 43.8ZM679.1 -2.2L680.1 105.1L710.2 105.0L708.9 -0.7ZM745.9 101.4L746.7 -11.6L717.0 -9.1L720.1 98.7ZM726.9 7.7L776.5 13.6L780.8 -9.3L727.8 -12.4ZM757.2 1.3L778.5 39.2L802.1 25.4L780.3 -13.2ZM777.5 10.9L757.6 51.0L781.9 65.7L802.7 23.9ZM777.7 40.6L731.0 44.7L730.2 65.4L781.5 60.5ZM744.0 61.8L780.7 107.9L802.2 91.1L765.4 42.4ZM886.8 2.1L859.7 -15.8L845.4 2.5L872.7 21.8ZM857.5 -16.6L823.3 1.6L834.4 23.5L871.7 3.1ZM818.6 1.5L816.7 39.1L845.4 43.5L848.6 0.3ZM820.4 39.3L874.9 71.8L887.1 51.0L833.7 19.6ZM857.1 49.5L868.0 93.1L895.0 85.0L886.3 46.0ZM876.4 65.2L843.8 90.6L856.9 110.5L891.9 85.5ZM868.8 88.0L830.9 72.9L822.5 92.6L856.8 109.3ZM915.7 8.5L980.0 7.8L981.1 -12.6L916.0 -9.5ZM934.0 -5.2L933.3 100.9L961.3 99.6L960.4 -5.2Z" fill="#e9ebe4"/></svg></h2><p class="tw" data-o="النسخ الجديدة والأفكار اللي لسه بتتعمل بتنزل على قناتي على واتساب الأول."><span>New versions and half-finished ideas go to my WhatsApp channel first.</span></p><a class="btn tw" data-o="تابع القناة على واتساب" href="https://whatsapp.com/channel/0029VbF9n2O5EjxzXl44zB19" rel="noopener"><span>Follow on WhatsApp</span></a></div>
+</section>
+</main>
+<footer><div><span dir="ltr">Duckeloper = duck + developer</span><a href="https://duckeloper-dev.github.io/eshraq/privacy-policy.html" data-t>Eshraq privacy policy</a><a href="mailto:duck.developer404@gmail.com" data-t>Write to me</a></div></footer>
+<script>(function(d,n){var m=new Date().getMonth(),s=d.getElementById('s'+[4,4,1,1,1,2,2,2,3,3,3,4][m]);if(s)s.checked=true;
+var c=n.connection||{},low=c.saveData||n.deviceMemory<=2||n.hardwareConcurrency<=2,st=d.querySelector('.stage');if(low||!window.IntersectionObserver)return;
+new IntersectionObserver(function(e){st.classList.toggle('go',e[e.length-1].isIntersecting)},{threshold:.15}).observe(st);
+if(!matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches)return;
+var L=[[d.querySelector('.bg'),6],[d.querySelector('.duck'),0],[d.querySelector('.front'),-13]],x=0,y=0,q=0;
+st.addEventListener('pointermove',function(e){x=e.clientX/innerWidth*2-1;y=e.clientY/innerHeight*2-1;if(!q)q=requestAnimationFrame(function(){q=0;L.forEach(function(l){if(l[1])l[0].style.transform='translate('+(x*l[1]).toFixed(1)+'px,'+(y*l[1]*.5).toFixed(1)+'px)'})})},{passive:true})})(document,navigator);
+(function(d,w){
+if(!w.fetch||!w.DOMParser||!Element.prototype.closest)return;
+var pages={};
+function get(u){return pages[u]||(pages[u]=fetch(u).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){return new DOMParser().parseFromString(h,'text/html')}).catch(function(e){delete pages[u];throw e}))}
+function tab(e){return e.target.closest&&e.target.closest('.lang')}
+['pointerover','touchstart','focusin'].forEach(function(n){d.addEventListener(n,function(e){var a=tab(e);if(a)get(a.href).catch(function(){})},{passive:true})});
+function copy(a,b,names){names.forEach(function(k){var v=b.getAttribute(k);if(v===null)a.removeAttribute(k);else if(v!==a.getAttribute(k))a.setAttribute(k,v)})}
+d.addEventListener('click',function(e){var a=tab(e);if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var u=a.href;
+get(u).then(function(n){var x=d.querySelectorAll('[data-t]'),y=n.querySelectorAll('[data-t]'),i;if(x.length!==y.length)throw 0;w.dispatchEvent(new Event('langstart'));
+for(i=0;i<x.length;i++){copy(x[i],y[i],['dir','lang','hreflang','href','alt','src','aria-label']);if(x[i].tagName!=='IMG'&&x[i].innerHTML!==y[i].innerHTML&&!x[i].hasAttribute('data-keep'))x[i].innerHTML=y[i].innerHTML}
+d.title=n.title;d.documentElement.lang=n.documentElement.lang;
+['link[rel=canonical]','meta[name=description]'].forEach(function(s){var p=d.querySelector(s),q=n.querySelector(s);if(p&&q)copy(p,q,['href','content'])});
+history.replaceState(null,'',u);w.dispatchEvent(new Event('langend'))}).catch(function(){location.href=u})})
+})(document,window);</script>
+</body>
+</html>

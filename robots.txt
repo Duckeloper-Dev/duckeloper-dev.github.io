@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duckeloper-dev.github.io/sitemap.xml
