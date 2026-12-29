@@ -41,6 +41,7 @@ h4{font-size:19px;line-height:1.45}h4 b{color:#b4491b}h4[dir=ltr]{text-align:lef
 .opts .ok button{background:#d3ead9;border-color:#2c6b4c}.opts .ok button:after{content:" ✓";color:#2c6b4c}
 .note{display:flex;align-items:center;gap:6px;margin-top:10px;padding:8px 8px 8px 12px;background:#ffe6c4;border-radius:9px;font-size:16px;text-align:right}
 .note img{flex:none;width:clamp(92px,26vw,140px);height:auto}.note span{display:inline-block}
+.why{display:none;margin-top:10px;padding:10px 13px 8px;background:#ffe6c4;border-radius:9px;font-size:17px;text-align:left}.why b{margin-right:4px;font-weight:400;color:#b4491b}
 details{margin-top:10px}summary{cursor:pointer;padding:8px 0;color:#2c6b4c}
 details ol,details ul{text-align:left;padding-left:26px;margin-top:4px}details li{margin-bottom:7px}
 .dia p{margin-top:4px;font-size:16px}.dia .btn{margin-top:8px}
@@ -80,7 +81,7 @@ footer.wrap{margin-top:34px;padding-top:22px;padding-bottom:30px;font-size:16px;
 @media screen{.quiz .q:not(.done) .ok button{background:#fff;border-color:#b9c3c7}.quiz .q:not(.done) .ok button:after{content:none}
 .quiz .q:not(.done) .opts button{cursor:pointer}.quiz .q:not(.done) .opts button:hover{border-color:#e2611a}
 .quiz .opts .bad button{background:#f6d5c9;border-color:#a5441c}.quiz .opts .bad button:after{content:" ✗";color:#a5441c}
-.quiz .q.mcq:not(.done) .note{display:none}}
+.quiz .q.mcq:not(.done) .note{display:none}.quiz .q.missed .why{display:block}}
 @media print{body{background:#fff;color:#000;font-size:12pt}.bar,.tools,.explain,.wake,.end,.pager,header nav,.dia .btn,.dia>p,.note img{display:none!important}.map{overflow:visible}.sheet{min-width:0;zoom:1!important}
 .q{background:none;box-shadow:none;border:1px solid #999;break-inside:avoid}h2 small,h3{color:#000}
 .blank,.dia.hide .blank:not(.shown){background:#fff;color:#000;border:1px solid #555}.dia.hide .blank:not(.shown):after{content:none}}</style>
@@ -114,12 +115,13 @@ footer.wrap{margin-top:34px;padding-top:22px;padding-bottom:30px;font-size:16px;
 <img src="point.webp" width="281" height="270" alt="شخصية Duckeloper بتشرح خيارات الامتحان" decoding="async">
 <div class="bubble"><strong>امتحان محايد</strong>
 <p>مش عايزك تحفظ مكان الإجابة. علّم على اللي ألخبطهولك، أو شيل العلامتين وامتحن بالترتيب.</p>
-<label><input type="checkbox" id="sq" checked> لخبط ترتيب الأسئلة</label>
+<label><input type="checkbox" id="sq" checked> لخبط ترتيب الأسئلة جوه كل نوع</label>
 <label><input type="checkbox" id="sa" checked> لخبط ترتيب الإجابات</label>
 <button type="button" class="btn" id="mixbtn">خلطة جديدة</button></div></div>
 <p id="none" hidden>مفيش أسئلة بالشكل ده.</p>
 <section class="module" id="mix" hidden>
-<div class="group"><h3>اختياري وصح وغلط</h3></div>
+<div class="group"><h3>صح وغلط (True or False)</h3></div>
+<div class="group"><h3>اختياري (MCQ)</h3></div>
 <div class="group"><h3>مقالي (Essay)</h3></div>
 <div class="group"><h3>أكمل (Complete)</h3></div>
 </section>
@@ -279,35 +281,35 @@ footer.wrap{margin-top:34px;padding-top:22px;padding-bottom:30px;font-size:16px;
 <article class="q tf" id="m3-tf-1" data-m="m3">
 <h4 dir="ltr" lang="en"><b>1.</b> The Physical Infrastructure is the foundation layer of the data center infrastructure.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0" class="ok"><button type="button">True</button></li><li data-i="1"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> It is the bottom layer: compute, storage and network hardware. It carries out the requests of the virtual and software-defined layers, such as storing data, running programs and making backup copies.</p></article>
 <article class="q tf" id="m3-tf-2" data-m="m3">
 <h4 dir="ltr" lang="en"><b>2.</b> Physical components such as compute systems, storage, and network devices do not require operating systems, system software, or protocols for their functions.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0"><button type="button">True</button></li><li data-i="1" class="ok"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> Physical components do need them: compute systems, storage and network devices require operating systems, system software and protocols to do their functions.</p></article>
 <article class="q tf" id="m3-tf-3" data-m="m3">
 <h4 dir="ltr" lang="en"><b>3.</b> A resource pool is an aggregation of computing resources, such as processing power, memory, storage, and network bandwidth.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0" class="ok"><button type="button">True</button></li><li data-i="1"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> Virtualization software pools the physical resources, then creates virtual resources from those pools.</p></article>
 <article class="q tf" id="m3-tf-4" data-m="m3">
 <h4 dir="ltr" lang="en"><b>4.</b> Software-defined infrastructure can only be deployed on the virtual layer and cannot be deployed on the physical layer.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0"><button type="button">True</button></li><li data-i="1" class="ok"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> It can be deployed on the virtual layer or on the physical layer. It abstracts the underlying resources and manages them in a centralized, automated, policy-driven way.</p></article>
 <article class="q tf" id="m3-tf-5" data-m="m3">
 <h4 dir="ltr" lang="en"><b>5.</b> When a service is selected from the service catalog, an associated workflow in the orchestration layer is triggered.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0" class="ok"><button type="button">True</button></li><li data-i="1"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> The orchestration layer runs that workflow and works with the components in the other layers and functions to invoke the provisioning tasks.</p></article>
 <article class="q tf" id="m3-tf-6" data-m="m3">
 <h4 dir="ltr" lang="en"><b>6.</b> Business continuity supports all the layers to provide uninterrupted services and includes adoption of measures to mitigate the impact of downtime.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0" class="ok"><button type="button">True</button></li><li data-i="1"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> It is a cross-layer function, with proactive measures (business impact analysis, risk assessment, backup, replication) and reactive ones (disaster recovery, disaster restart).</p></article>
 <article class="q tf" id="m3-tf-7" data-m="m3">
 <h4 dir="ltr" lang="en"><b>7.</b> Disaster recovery and disaster restart are proactive business continuity measures.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0"><button type="button">True</button></li><li data-i="1" class="ok"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> They are reactive measures, used after a disaster. The proactive ones are business impact analysis, risk assessment, and solutions such as backup and replication.</p></article>
 <article class="q tf" id="m3-tf-8" data-m="m3">
 <h4 dir="ltr" lang="en"><b>8.</b> Firewall, intrusion detection and prevention systems, and antivirus are administrative security mechanisms.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0"><button type="button">True</button></li><li data-i="1" class="ok"><button type="button">False</button></li></ul>
-</article></div>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> They are technical security mechanisms. The administrative ones are security and personnel policies and standard procedures.</p></article></div>
 <div class="group"><h3>اختياري (MCQ)</h3>
 <article class="q mcq" id="m3-mcq-1" data-m="m3">
 <h4 dir="ltr" lang="en"><b>1.</b> Which layer executes the requests generated by the virtual and software-defined layers such as storing data on storage devices, performing compute-to-compute communication, executing programs on compute systems, and creating backup copies of data?</h4>
@@ -435,35 +437,35 @@ footer.wrap{margin-top:34px;padding-top:22px;padding-bottom:30px;font-size:16px;
 <article class="q tf" id="m4-tf-1" data-m="m4">
 <h4 dir="ltr" lang="en"><b>1.</b> A compute cluster is a group of two or more compute systems that function together, sharing certain network and storage resources, and logically viewed as a single system.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0" class="ok"><button type="button">True</button></li><li data-i="1"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> Applications are deployed on compute clusters for high availability and to balance the computing workload.</p></article>
 <article class="q tf" id="m4-tf-2" data-m="m4">
 <h4 dir="ltr" lang="en"><b>2.</b> Random-Access Memory (RAM) is persistent semiconductor memory containing boot, power management, and other device-specific firmware.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0"><button type="button">True</button></li><li data-i="1" class="ok"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> That describes ROM. RAM is volatile memory: it holds the data and programs in use, and loses them when the power goes off.</p></article>
 <article class="q tf" id="m4-tf-3" data-m="m4">
 <h4 dir="ltr" lang="en"><b>3.</b> The operating system (OS) acts as an intermediary between a user of a compute system and the compute system hardware, and provides a user interface (UI) such as GUI or Command Line.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0" class="ok"><button type="button">True</button></li><li data-i="1"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> Besides the user interface, the OS manages the hardware and software and offers system calls (APIs) and services to applications.</p></article>
 <article class="q tf" id="m4-tf-4" data-m="m4">
 <h4 dir="ltr" lang="en"><b>4.</b> In virtual memory, the memory management unit (MMU) of the processor maps the virtual address to the physical address, while the virtual memory manager (VMM) manages virtual memory and physical memory allocation.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0" class="ok"><button type="button">True</button></li><li data-i="1"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> Virtual memory also uses part of the storage drive (swap space) as physical memory, and inactive pages are moved there by paging.</p></article>
 <article class="q tf" id="m4-tf-5" data-m="m4">
 <h4 dir="ltr" lang="en"><b>5.</b> Logical Volume Manager (LVM) does not allow administrators to change storage allocation while an application is running.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0"><button type="button">True</button></li><li data-i="1" class="ok"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> LVM does allow it: an administrator can change storage allocation, for example extend a logical volume, while the application keeps running.</p></article>
 <article class="q tf" id="m4-tf-6" data-m="m4">
 <h4 dir="ltr" lang="en"><b>6.</b> In partitioning, several physical drives are grouped together and presented to the host as one big logical volume.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0"><button type="button">True</button></li><li data-i="1" class="ok"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> That describes concatenation. Partitioning is the opposite: one physical drive is divided into smaller logical volumes.</p></article>
 <article class="q tf" id="m4-tf-7" data-m="m4">
 <h4 dir="ltr" lang="en"><b>7.</b> The block size of a file system is fixed at the time of its creation, and a file system block is the smallest unit allocated for storing data.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0" class="ok"><button type="button">True</button></li><li data-i="1"><button type="button">False</button></li></ul>
-</article>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> A bigger file takes several blocks, and they can stop being contiguous (fragmentation) as data is added or deleted.</p></article>
 <article class="q tf" id="m4-tf-8" data-m="m4">
 <h4 dir="ltr" lang="en"><b>8.</b> Each blade server contains its own independent power supply, cooling unit, monitor, keyboard, and mouse, and occupies significant floor space.</h4>
 <ul class="opts" dir="ltr" lang="en"><li data-i="0"><button type="button">True</button></li><li data-i="1" class="ok"><button type="button">False</button></li></ul>
-</article></div>
+<p class="why" dir="ltr" lang="en"><b dir="rtl" lang="ar">ليه؟</b> That describes a tower server. A blade has only the core processing components; blades share power and cooling in one enclosure, so they save floor space.</p></article></div>
 <div class="group"><h3>اختياري (MCQ)</h3>
 <article class="q mcq" id="m4-mcq-1" data-m="m4">
 <h4 dir="ltr" lang="en"><b>1.</b> In an enterprise data center, applications are typically deployed on compute clusters for:</h4>
@@ -527,12 +529,12 @@ footer.wrap{margin-top:34px;padding-top:22px;padding-bottom:30px;font-size:16px;
 </aside>
 </main>
 <footer class="wrap">
-<p>الأسئلة والإجابات من ملف مراجعة على منهج <span dir="ltr">EMC Information Storage and Management</span>، ومش امتحان رسمي. لو لقيت غلط <a href="mailto:duck.developer404@gmail.com">ابعتلي</a>.</p>
+<p>الأسئلة والإجابات من ملف مراجعة على منهج <span dir="ltr">EMC Information Storage and Management</span>، ومش امتحان رسمي. شرح أسئلة الصح والغلط إضافة مني، مش من الملف. لو لقيت غلط <a href="mailto:duck.developer404@gmail.com">ابعتلي</a>.</p>
 <p><a href="/ar/">Duckeloper</a></p>
 </footer>
 <script>(function(d){
 var R=d.documentElement,all=function(s,e){return [].slice.call((e||d).querySelectorAll(s))},one=function(s){return d.querySelector(s)};
-var qs=all('.q'),marked=qs.filter(function(q){return q.querySelector('.opts')}),dia=one('#diagram'),KEY='ism-quiz',S={view:'study',p:{},seed:0,q:true,a:true},mod='all',wrong=false;
+var qs=all('.q'),marked=qs.filter(function(q){return q.querySelector('.opts')}),kind=function(c){return qs.filter(function(q){return q.classList.contains(c)})},dia=one('#diagram'),KEY='ism-quiz',S={view:'study',p:{},seed:0,q:true,a:true},mod='all',wrong=false;
 var homes=all('.module:not(#mix) .group').map(function(g){return[g,all('.q',g)]}),slots=all('#mix .group');
 var choices=all('.q.mcq .opts').map(function(u){return[u,all('li',u)]});
 qs.forEach(function(q){var b=q.querySelector('h4 b');if(b)b.dataset.n=b.textContent});
@@ -543,12 +545,12 @@ function flat(){return S.view==='quiz'&&S.q}
 function dice(a){return function(){a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t^=t+Math.imul(t^t>>>7,61|t);return((t^t>>>14)>>>0)/4294967296}}
 function shuffle(list,r){var a=list.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),x=a[i];a[i]=a[j];a[j]=x}return a}
 function arrange(){
-if(flat()){var r=dice(S.seed),sets=[marked,qs.filter(function(q){return q.classList.contains('essay')}),[dia]];sets.forEach(function(set,k){shuffle(set,r).forEach(function(q){slots[k].appendChild(q)})})}
+if(flat()){var r=dice(S.seed),sets=[kind('tf'),kind('mcq'),kind('essay'),[dia]];sets.forEach(function(set,k){shuffle(set,r).forEach(function(q){slots[k].appendChild(q)})})}
 else homes.forEach(function(h){h[1].forEach(function(q){h[0].appendChild(q)})});
 var ra=dice(S.seed+1);choices.forEach(function(c){(S.view==='quiz'&&S.a?shuffle(c[1],ra):c[1]).forEach(function(li,k){c[0].appendChild(li);li.querySelector('.l').textContent='ABCD'[k]+')'})})}
 function number(){var on=flat(),n=0;all(on?'#mix .q':'.q').forEach(function(q){var b=q.querySelector('h4 b');if(b)b.textContent=!on?b.dataset.n:q.hidden?'':(++n)+'.'})}
 function isWrong(q){var i=S.p[q.id];return i!==undefined&&!q.querySelector('li[data-i="'+i+'"]').classList.contains('ok')}
-function paint(){var n=0,r=0;marked.forEach(function(q){var i=S.p[q.id];q.classList.toggle('done',i!==undefined);all('.opts li',q).forEach(function(li){li.classList.toggle('bad',+li.dataset.i===i&&!li.classList.contains('ok'))});if(i!==undefined){n++;if(!isWrong(q))r++}});
+function paint(){var n=0,r=0;marked.forEach(function(q){var i=S.p[q.id];q.classList.toggle('done',i!==undefined);q.classList.toggle('missed',isWrong(q));all('.opts li',q).forEach(function(li){li.classList.toggle('bad',+li.dataset.i===i&&!li.classList.contains('ok'))});if(i!==undefined){n++;if(!isWrong(q))r++}});
 one('#score').textContent='صح '+r+'/'+n;one('#wrong').textContent='غلطاتي ('+(n-r)+')'}
 function filter(){var t=one('#find').value.trim().toLowerCase();qs.forEach(function(q){q.hidden=!((mod==='all'||q.dataset.m===mod)&&(!t||q.textContent.toLowerCase().indexOf(t)>-1)&&(!wrong||isWrong(q)))});
 all('.group,.module').forEach(function(g){g.hidden=!g.querySelector('.q:not([hidden])')});one('#none').hidden=!!one('.q:not([hidden])');number()}
